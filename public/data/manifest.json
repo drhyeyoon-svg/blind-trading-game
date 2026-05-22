@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "adobe",
+    "displayName": "Adobe",
+    "csvPath": "/data/adobe.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "affirm",
+    "displayName": "Affirm",
+    "csvPath": "/data/affirm.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "airbnb",
+    "displayName": "Airbnb",
+    "csvPath": "/data/airbnb.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "albemarle",
+    "displayName": "Albemarle",
+    "csvPath": "/data/albemarle.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "alcoa",
+    "displayName": "Alcoa",
+    "csvPath": "/data/alcoa.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "alibaba",
+    "displayName": "Alibaba",
+    "csvPath": "/data/alibaba.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "alphabet_a",
+    "displayName": "Alphabet A",
+    "csvPath": "/data/alphabet_a.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "alphabet_c",
+    "displayName": "Alphabet C",
+    "csvPath": "/data/alphabet_c.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "amazon",
+    "displayName": "Amazon",
+    "csvPath": "/data/amazon.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "amc",
+    "displayName": "Amc",
+    "csvPath": "/data/amc.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "amd",
+    "displayName": "Amd",
+    "csvPath": "/data/amd.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "amex",
+    "displayName": "Amex",
+    "csvPath": "/data/amex.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "analog_devices",
+    "displayName": "Analog Devices",
+    "csvPath": "/data/analog_devices.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "apple",
+    "displayName": "Apple",
+    "csvPath": "/data/apple.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "applied_materials",
+    "displayName": "Applied Materials",
+    "csvPath": "/data/applied_materials.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "applovin",
+    "displayName": "Applovin",
+    "csvPath": "/data/applovin.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "arm",
+    "displayName": "Arm",
+    "csvPath": "/data/arm.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "asml",
+    "displayName": "Asml",
+    "csvPath": "/data/asml.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "atlassian",
+    "displayName": "Atlassian",
+    "csvPath": "/data/atlassian.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "baker_hughes",
+    "displayName": "Baker Hughes",
+    "csvPath": "/data/baker_hughes.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "bank_of_america",
+    "displayName": "Bank Of America",
+    "csvPath": "/data/bank_of_america.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "beam",
+    "displayName": "Beam",
+    "csvPath": "/data/beam.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "beyond_meat",
+    "displayName": "Beyond Meat",
+    "csvPath": "/data/beyond_meat.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "biogen",
+    "displayName": "Biogen",
+    "csvPath": "/data/biogen.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "biontech",
+    "displayName": "Biontech",
+    "csvPath": "/data/biontech.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "bit_digital",
+    "displayName": "Bit Digital",
+    "csvPath": "/data/bit_digital.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "blackberry",
+    "displayName": "Blackberry",
+    "csvPath": "/data/blackberry.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "blackrock",
+    "displayName": "Blackrock",
+    "csvPath": "/data/blackrock.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "blackstone",
+    "displayName": "Blackstone",
+    "csvPath": "/data/blackstone.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "blink_charging",
+    "displayName": "Blink Charging",
+    "csvPath": "/data/blink_charging.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "boeing",
+    "displayName": "Boeing",
+    "csvPath": "/data/boeing.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "booking",
+    "displayName": "Booking",
+    "csvPath": "/data/booking.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "broadcom",
+    "displayName": "Broadcom",
+    "csvPath": "/data/broadcom.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "byd",
+    "displayName": "Byd",
+    "csvPath": "/data/byd.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "c3ai",
+    "displayName": "C3ai",
+    "csvPath": "/data/c3ai.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "carvana",
+    "displayName": "Carvana",
+    "csvPath": "/data/carvana.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "caterpillar",
+    "displayName": "Caterpillar",
+    "csvPath": "/data/caterpillar.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "celsius",
+    "displayName": "Celsius",
+    "csvPath": "/data/celsius.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "chargepoint",
+    "displayName": "Chargepoint",
+    "csvPath": "/data/chargepoint.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "cheniere",
+    "displayName": "Cheniere",
+    "csvPath": "/data/cheniere.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "chevron",
+    "displayName": "Chevron",
+    "csvPath": "/data/chevron.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "chipotle",
+    "displayName": "Chipotle",
+    "csvPath": "/data/chipotle.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "citigroup",
+    "displayName": "Citigroup",
+    "csvPath": "/data/citigroup.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "cleanspark",
+    "displayName": "Cleanspark",
+    "csvPath": "/data/cleanspark.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "cleveland_cliffs",
+    "displayName": "Cleveland Cliffs",
+    "csvPath": "/data/cleveland_cliffs.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "cloudflare",
+    "displayName": "Cloudflare",
+    "csvPath": "/data/cloudflare.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "coherent",
+    "displayName": "Coherent",
+    "csvPath": "/data/coherent.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "coinbase",
+    "displayName": "Coinbase",
+    "csvPath": "/data/coinbase.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "conocophillips",
+    "displayName": "Conocophillips",
+    "csvPath": "/data/conocophillips.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "costco",
+    "displayName": "Costco",
+    "csvPath": "/data/costco.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "crispr",
+    "displayName": "Crispr",
+    "csvPath": "/data/crispr.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "crocs",
+    "displayName": "Crocs",
+    "csvPath": "/data/crocs.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "crowdstrike",
+    "displayName": "Crowdstrike",
+    "csvPath": "/data/crowdstrike.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "datadog",
+    "displayName": "Datadog",
+    "csvPath": "/data/datadog.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "deere",
+    "displayName": "Deere",
+    "csvPath": "/data/deere.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "dell",
+    "displayName": "Dell",
+    "csvPath": "/data/dell.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "dexcom",
+    "displayName": "Dexcom",
+    "csvPath": "/data/dexcom.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "disney",
+    "displayName": "Disney",
+    "csvPath": "/data/disney.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "doordash",
+    "displayName": "Doordash",
+    "csvPath": "/data/doordash.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "editas",
+    "displayName": "Editas",
+    "csvPath": "/data/editas.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "enphase",
+    "displayName": "Enphase",
+    "csvPath": "/data/enphase.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "entegra",
+    "displayName": "Entegra",
+    "csvPath": "/data/entegra.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "eog",
+    "displayName": "Eog",
+    "csvPath": "/data/eog.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "estee_lauder",
+    "displayName": "Estee Lauder",
+    "csvPath": "/data/estee_lauder.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "etsy",
+    "displayName": "Etsy",
+    "csvPath": "/data/etsy.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "expedia",
+    "displayName": "Expedia",
+    "csvPath": "/data/expedia.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "exxon",
+    "displayName": "Exxon",
+    "csvPath": "/data/exxon.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "ferrari",
+    "displayName": "Ferrari",
+    "csvPath": "/data/ferrari.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "fiverr",
+    "displayName": "Fiverr",
+    "csvPath": "/data/fiverr.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "ford",
+    "displayName": "Ford",
+    "csvPath": "/data/ford.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "freeport",
+    "displayName": "Freeport",
+    "csvPath": "/data/freeport.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "gamestop",
+    "displayName": "Gamestop",
+    "csvPath": "/data/gamestop.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "general_motors",
+    "displayName": "General Motors",
+    "csvPath": "/data/general_motors.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "ginkgo",
+    "displayName": "Ginkgo",
+    "csvPath": "/data/ginkgo.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "goldman_sachs",
+    "displayName": "Goldman Sachs",
+    "csvPath": "/data/goldman_sachs.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "halliburton",
+    "displayName": "Halliburton",
+    "csvPath": "/data/halliburton.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "home_depot",
+    "displayName": "Home Depot",
+    "csvPath": "/data/home_depot.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "honda",
+    "displayName": "Honda",
+    "csvPath": "/data/honda.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "hut8",
+    "displayName": "Hut8",
+    "csvPath": "/data/hut8.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "illumina",
+    "displayName": "Illumina",
+    "csvPath": "/data/illumina.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "intel",
+    "displayName": "Intel",
+    "csvPath": "/data/intel.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "intellia",
+    "displayName": "Intellia",
+    "csvPath": "/data/intellia.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "interactive_brokers",
+    "displayName": "Interactive Brokers",
+    "csvPath": "/data/interactive_brokers.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "intuitive_surgical",
+    "displayName": "Intuitive Surgical",
+    "csvPath": "/data/intuitive_surgical.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "jpmorgan",
+    "displayName": "Jpmorgan",
+    "csvPath": "/data/jpmorgan.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "kkr",
+    "displayName": "Kkr",
+    "csvPath": "/data/kkr.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "kla",
+    "displayName": "Kla",
+    "csvPath": "/data/kla.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "koss",
+    "displayName": "Koss",
+    "csvPath": "/data/koss.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "kr_alteogen",
+    "displayName": "Kr Alteogen",
+    "csvPath": "/data/kr_alteogen.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_celltrion",
+    "displayName": "Kr Celltrion",
+    "csvPath": "/data/kr_celltrion.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_ecopro",
+    "displayName": "Kr Ecopro",
+    "csvPath": "/data/kr_ecopro.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_ecopro_bm",
+    "displayName": "Kr Ecopro Bm",
+    "csvPath": "/data/kr_ecopro_bm.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_hyundai_mobis",
+    "displayName": "Kr Hyundai Mobis",
+    "csvPath": "/data/kr_hyundai_mobis.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_hyundai_motor",
+    "displayName": "Kr Hyundai Motor",
+    "csvPath": "/data/kr_hyundai_motor.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_kakao",
+    "displayName": "Kr Kakao",
+    "csvPath": "/data/kr_kakao.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_kb_financial",
+    "displayName": "Kr Kb Financial",
+    "csvPath": "/data/kr_kb_financial.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_kia",
+    "displayName": "Kr Kia",
+    "csvPath": "/data/kr_kia.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_lg_chem",
+    "displayName": "Kr Lg Chem",
+    "csvPath": "/data/kr_lg_chem.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_lg_energy_solution",
+    "displayName": "Kr Lg Energy Solution",
+    "csvPath": "/data/kr_lg_energy_solution.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_naver",
+    "displayName": "Kr Naver",
+    "csvPath": "/data/kr_naver.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_ncsoft",
+    "displayName": "Kr Ncsoft",
+    "csvPath": "/data/kr_ncsoft.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_samsung_biologics",
+    "displayName": "Kr Samsung Biologics",
+    "csvPath": "/data/kr_samsung_biologics.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_samsung_ct",
+    "displayName": "Kr Samsung Ct",
+    "csvPath": "/data/kr_samsung_ct.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_samsung_electronics",
+    "displayName": "Kr Samsung Electronics",
+    "csvPath": "/data/kr_samsung_electronics.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_samsung_sdi",
+    "displayName": "Kr Samsung Sdi",
+    "csvPath": "/data/kr_samsung_sdi.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_shinhan_financial",
+    "displayName": "Kr Shinhan Financial",
+    "csvPath": "/data/kr_shinhan_financial.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "kr_sk_hynix",
+    "displayName": "Kr Sk Hynix",
+    "csvPath": "/data/kr_sk_hynix.csv",
+    "market": "KR",
+    "currency": "KRW"
+  },
+  {
+    "id": "lam_research",
+    "displayName": "Lam Research",
+    "csvPath": "/data/lam_research.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "li_auto",
+    "displayName": "Li Auto",
+    "csvPath": "/data/li_auto.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "lithium_americas",
+    "displayName": "Lithium Americas",
+    "csvPath": "/data/lithium_americas.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "lowes",
+    "displayName": "Lowes",
+    "csvPath": "/data/lowes.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "lucid",
+    "displayName": "Lucid",
+    "csvPath": "/data/lucid.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "lululemon",
+    "displayName": "Lululemon",
+    "csvPath": "/data/lululemon.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "lyft",
+    "displayName": "Lyft",
+    "csvPath": "/data/lyft.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "marathon_digital",
+    "displayName": "Marathon Digital",
+    "csvPath": "/data/marathon_digital.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "marathon_petroleum",
+    "displayName": "Marathon Petroleum",
+    "csvPath": "/data/marathon_petroleum.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "mastercard",
+    "displayName": "Mastercard",
+    "csvPath": "/data/mastercard.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "mcdonalds",
+    "displayName": "Mcdonalds",
+    "csvPath": "/data/mcdonalds.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "mercadolibre",
+    "displayName": "Mercadolibre",
+    "csvPath": "/data/mercadolibre.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "meta",
+    "displayName": "Meta",
+    "csvPath": "/data/meta.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "microchip",
+    "displayName": "Microchip",
+    "csvPath": "/data/microchip.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "micron",
+    "displayName": "Micron",
+    "csvPath": "/data/micron.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "microsoft",
+    "displayName": "Microsoft",
+    "csvPath": "/data/microsoft.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "microstrategy",
+    "displayName": "Microstrategy",
+    "csvPath": "/data/microstrategy.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "mobileye",
+    "displayName": "Mobileye",
+    "csvPath": "/data/mobileye.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "moderna",
+    "displayName": "Moderna",
+    "csvPath": "/data/moderna.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "mongodb",
+    "displayName": "Mongodb",
+    "csvPath": "/data/mongodb.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "monolithic_power",
+    "displayName": "Monolithic Power",
+    "csvPath": "/data/monolithic_power.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "morgan_stanley",
+    "displayName": "Morgan Stanley",
+    "csvPath": "/data/morgan_stanley.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "mp_materials",
+    "displayName": "Mp Materials",
+    "csvPath": "/data/mp_materials.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "netflix",
+    "displayName": "Netflix",
+    "csvPath": "/data/netflix.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "newmont",
+    "displayName": "Newmont",
+    "csvPath": "/data/newmont.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "nike",
+    "displayName": "Nike",
+    "csvPath": "/data/nike.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "nintendo",
+    "displayName": "Nintendo",
+    "csvPath": "/data/nintendo.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "nio",
+    "displayName": "Nio",
+    "csvPath": "/data/nio.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "novavax",
+    "displayName": "Novavax",
+    "csvPath": "/data/novavax.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "nubank",
+    "displayName": "Nubank",
+    "csvPath": "/data/nubank.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "nvidia",
+    "displayName": "Nvidia",
+    "csvPath": "/data/nvidia.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "nxp",
+    "displayName": "Nxp",
+    "csvPath": "/data/nxp.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "occidental",
+    "displayName": "Occidental",
+    "csvPath": "/data/occidental.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "okta",
+    "displayName": "Okta",
+    "csvPath": "/data/okta.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "onsemi",
+    "displayName": "Onsemi",
+    "csvPath": "/data/onsemi.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "opendoor",
+    "displayName": "Opendoor",
+    "csvPath": "/data/opendoor.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "oracle",
+    "displayName": "Oracle",
+    "csvPath": "/data/oracle.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "pacbio",
+    "displayName": "Pacbio",
+    "csvPath": "/data/pacbio.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "palantir",
+    "displayName": "Palantir",
+    "csvPath": "/data/palantir.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "paloalto",
+    "displayName": "Paloalto",
+    "csvPath": "/data/paloalto.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "paypal",
+    "displayName": "Paypal",
+    "csvPath": "/data/paypal.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "pdd",
+    "displayName": "Pdd",
+    "csvPath": "/data/pdd.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "pinterest",
+    "displayName": "Pinterest",
+    "csvPath": "/data/pinterest.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "qualcomm",
+    "displayName": "Qualcomm",
+    "csvPath": "/data/qualcomm.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "quantumscape",
+    "displayName": "Quantumscape",
+    "csvPath": "/data/quantumscape.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "recursion",
+    "displayName": "Recursion",
+    "csvPath": "/data/recursion.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "reddit",
+    "displayName": "Reddit",
+    "csvPath": "/data/reddit.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "regeneron",
+    "displayName": "Regeneron",
+    "csvPath": "/data/regeneron.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "riot",
+    "displayName": "Riot",
+    "csvPath": "/data/riot.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "rivian",
+    "displayName": "Rivian",
+    "csvPath": "/data/rivian.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "robinhood",
+    "displayName": "Robinhood",
+    "csvPath": "/data/robinhood.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "roblox",
+    "displayName": "Roblox",
+    "csvPath": "/data/roblox.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "roku",
+    "displayName": "Roku",
+    "csvPath": "/data/roku.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "salesforce",
+    "displayName": "Salesforce",
+    "csvPath": "/data/salesforce.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "samsung",
+    "displayName": "Samsung",
+    "csvPath": "/data/samsung.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "schlumberger",
+    "displayName": "Schlumberger",
+    "csvPath": "/data/schlumberger.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "schwab",
+    "displayName": "Schwab",
+    "csvPath": "/data/schwab.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "sea_ltd",
+    "displayName": "Sea Ltd",
+    "csvPath": "/data/sea_ltd.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "sentinelone",
+    "displayName": "Sentinelone",
+    "csvPath": "/data/sentinelone.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "servicenow",
+    "displayName": "Servicenow",
+    "csvPath": "/data/servicenow.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "snap",
+    "displayName": "Snap",
+    "csvPath": "/data/snap.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "snowflake",
+    "displayName": "Snowflake",
+    "csvPath": "/data/snowflake.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "sofi",
+    "displayName": "Sofi",
+    "csvPath": "/data/sofi.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "solaredge",
+    "displayName": "Solaredge",
+    "csvPath": "/data/solaredge.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "sony",
+    "displayName": "Sony",
+    "csvPath": "/data/sony.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "soundhound",
+    "displayName": "Soundhound",
+    "csvPath": "/data/soundhound.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "spotify",
+    "displayName": "Spotify",
+    "csvPath": "/data/spotify.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "starbucks",
+    "displayName": "Starbucks",
+    "csvPath": "/data/starbucks.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "stellantis",
+    "displayName": "Stellantis",
+    "csvPath": "/data/stellantis.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "supermicro",
+    "displayName": "Supermicro",
+    "csvPath": "/data/supermicro.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "target",
+    "displayName": "Target",
+    "csvPath": "/data/target.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "teladoc",
+    "displayName": "Teladoc",
+    "csvPath": "/data/teladoc.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "teradyne",
+    "displayName": "Teradyne",
+    "csvPath": "/data/teradyne.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "tesla",
+    "displayName": "Tesla",
+    "csvPath": "/data/tesla.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "texas_instruments",
+    "displayName": "Texas Instruments",
+    "csvPath": "/data/texas_instruments.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "toyota",
+    "displayName": "Toyota",
+    "csvPath": "/data/toyota.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "trade_desk",
+    "displayName": "Trade Desk",
+    "csvPath": "/data/trade_desk.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "tsmc",
+    "displayName": "Tsmc",
+    "csvPath": "/data/tsmc.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "twist",
+    "displayName": "Twist",
+    "csvPath": "/data/twist.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "uber",
+    "displayName": "Uber",
+    "csvPath": "/data/uber.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "uipath",
+    "displayName": "Uipath",
+    "csvPath": "/data/uipath.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "unity",
+    "displayName": "Unity",
+    "csvPath": "/data/unity.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "upstart",
+    "displayName": "Upstart",
+    "csvPath": "/data/upstart.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "valero",
+    "displayName": "Valero",
+    "csvPath": "/data/valero.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "vertex",
+    "displayName": "Vertex",
+    "csvPath": "/data/vertex.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "visa",
+    "displayName": "Visa",
+    "csvPath": "/data/visa.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "walmart",
+    "displayName": "Walmart",
+    "csvPath": "/data/walmart.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "warner_bros_discovery",
+    "displayName": "Warner Bros Discovery",
+    "csvPath": "/data/warner_bros_discovery.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "western_digital",
+    "displayName": "Western Digital",
+    "csvPath": "/data/western_digital.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "xpeng",
+    "displayName": "Xpeng",
+    "csvPath": "/data/xpeng.csv",
+    "market": "US",
+    "currency": "USD"
+  },
+  {
+    "id": "zscaler",
+    "displayName": "Zscaler",
+    "csvPath": "/data/zscaler.csv",
+    "market": "US",
+    "currency": "USD"
+  }
+]
